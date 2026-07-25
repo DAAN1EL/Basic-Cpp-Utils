@@ -6,5 +6,5 @@ set(CMAKE_CXX_STANDARD 23)
 add_library(CppUtils STATIC
         Source/Random.cpp
         Source/Random.h
-
+        Source/Buffer.h
 )
